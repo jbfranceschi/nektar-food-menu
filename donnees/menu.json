@@ -29,8 +29,8 @@
       ]
     },
     {
-      "nom": "Le Grilled cheese",
-      "description": "Pain de mie doré au beurre, cœur de fromages fondus qui filent à chaque bouchée. Aussi en version pastrami (+ 2 €).",
+      "nom": "Le Grilled cheese au pastrami",
+      "description": "Pain de mie doré au beurre, pastrami fondant et fromages fondus qui filent à chaque bouchée.",
       "prix": "16 €",
       "allergenes": [
         "gluten",
@@ -59,8 +59,8 @@
     },
     {
       "nom": "La pièce du boucher à partager",
-      "description": "Pièce de la Maison Le Sage, selon disponibilité accompagnée de pommes de terre grenaille et son jus corsé.",
-      "prix": "13 € / 100 g",
+      "description": "Pièce de la Maison Le Sage selon arrivage, ou bœuf Wagyu (+ 6 € / 100 g), accompagnée de pommes de terre grenaille et de son jus corsé.",
+      "prix": "à partir de 13 € / 100 g",
       "allergenes": []
     },
     {
