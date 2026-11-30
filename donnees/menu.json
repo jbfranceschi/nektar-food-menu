@@ -2,41 +2,39 @@
   "titre": "Menu",
   "articles": [
     {
-      "nom": "Crudo de la pêche du jour",
-      "description": "Poisson cru tranché minute, selon l’arrivée de criée, vinaigrette aux agrumes, poivre Sarawak et autres épices, huile verte et son condiment kumquat.",
-      "prix": "19 €",
+      "nom": "Crispy rice au thon rouge",
+      "description": "Riz vinaigré pané et frit minute, croustillant dehors, fondant dedans, coiffé de thon rouge taillé au couteau et d’une mayonnaise sriracha relevée.",
+      "prix": "24 €",
       "allergenes": [
-        "poisson"
+        "poisson",
+        "gluten",
+        "oeufs",
+        "moutarde"
       ]
     },
     {
-      "nom": "Tartare de veau, sauce tonnato",
-      "description": "Veau de la Maison Lesage, taillé au couteau, à la sauce tonnato maison (mayonnaise maison montée à l’huile d’olive, anchois, câpres, thon).",
+      "nom": "Pressé de cochon, crème de butternut",
+      "description": "Cochon confit de longues heures au four, pressé puis doré à la poêle, servi sur une crème de butternut aux épices douces.",
       "prix": "17 €",
       "allergenes": [
-        "moutarde",
-        "oeufs",
-        "poisson",
-        "gluten"
-      ]
-    },
-    {
-      "nom": "Beignets de courgettes & aubergines, cervelle de canut",
-      "description": "Légumes en beignets dorés et croustillants, servis avec une cervelle de canut à la lyonnaise : faisselle, herbes fraîches et échalote.",
-      "prix": "13 €",
-      "allergenes": [
-        "gluten",
         "lactose"
       ]
     },
     {
-      "nom": "Le Croque-monsieur",
-      "description": "Pain de mie, jambon blanc, Cantal et emmental avec sa sauce Mornay.",
-      "prix": "15 €",
+      "nom": "Pleurotes & shiitakés en persillade",
+      "description": "Pleurotes et shiitakés saisis à feu vif, généreuse persillade à l’ail frais et au persil plat.",
+      "prix": "18 €",
+      "allergenes": [
+        "lactose"
+      ]
+    },
+    {
+      "nom": "Le Grilled cheese",
+      "description": "Pain de mie doré au beurre, cœur de fromages fondus qui filent à chaque bouchée. Aussi en version pastrami (+ 2 €).",
+      "prix": "16 €",
       "allergenes": [
         "gluten",
-        "lactose",
-        "moutarde"
+        "lactose"
       ]
     },
     {
