@@ -38,6 +38,14 @@
       ]
     },
     {
+      "nom": "Foie gras de canard maison",
+      "description": "Foie gras mi-cuit préparé par nos soins, servi avec son pain grillé et une pointe de fleur de sel.",
+      "prix": "18 €",
+      "allergenes": [
+        "gluten"
+      ]
+    },
+    {
       "nom": "Planche de charcuterie",
       "description": "Charcuteries de la Maison Oliveras (Cecina de León, Lomito Ibérique, Jambon Ibérique Bellota) servies avec son pain.",
       "prix": "26 €",
