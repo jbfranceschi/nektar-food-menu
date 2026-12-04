@@ -7,6 +7,7 @@
   var feuille = document.getElementById("feuille");
   var contenu = document.getElementById("contenu");
   if (!feuille || !contenu) return;
+  var racine = document.documentElement;
   var LARGEUR = 1050, S_MIN = 0.4, S_MAX = 1.12;
 
   function deborde(el) {
@@ -51,11 +52,11 @@
 
   function zoomer() {
     var w = Math.min(document.documentElement.clientWidth, 1100);
-    feuille.style.setProperty("--z", (w / LARGEUR).toFixed(4));
+    racine.style.setProperty("--z", (w / LARGEUR).toFixed(4));
   }
 
   function tout() {
-    feuille.style.setProperty("--z", 1);
+    racine.style.setProperty("--z", 1);
     ajuster();
     zoomer();
     feuille.classList.add("prete");

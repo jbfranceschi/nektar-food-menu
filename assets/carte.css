@@ -24,6 +24,7 @@
   --or: #ddb547;           /* doré officiel NEKTAR */
   --or-trait: #ddb547;
   --texte: #f6f3ee;
+  --z: 1;                  /* zoom d'affichage à l'écran, ajusté par ajuster.js */
 }
 
 * { box-sizing: border-box; }
@@ -34,18 +35,24 @@ html, body {
   background: var(--fond);
 }
 
-/* ---------- Écran : la feuille remplit la largeur, centrée ---------- */
+/* ---------- Écran : la feuille remplit la largeur, centrée ----------
+   La feuille garde sa mise en page de 1050 px et elle est réduite par
+   transform: scale(). On n'utilise pas « zoom » : certains navigateurs mobiles
+   (navigateur intégré d'Instagram sur iPhone, par exemple) agrandissaient alors
+   le texte sans agrandir les cadres, et les plats se chevauchaient. */
+body { padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
 .ecran {
-  display: flex;
-  justify-content: center;
-  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  width: calc(1050px * var(--z));
+  height: calc(1484px * var(--z));
+  margin: 0 auto;
+  overflow: hidden;
 }
 
 .feuille {
   --s: 1;          /* échelle du texte, ajustée par ajuster.js */
   --pad: 0px;      /* espace ajouté entre les articles, ajusté par ajuster.js */
-  --z: 1;          /* zoom d'affichage, ajusté par ajuster.js */
-  zoom: var(--z);
+  transform: scale(var(--z));
+  transform-origin: 0 0;
   position: relative;
   flex: none;
   width: 1050px;
@@ -238,8 +245,10 @@ html, body {
 @page { size: A4; margin: 0; }
 @media print {
   html, body { background: var(--fond); }
-  .ecran { display: block; padding: 0; }
+  body { padding: 0; }
+  .ecran { width: auto; height: auto; overflow: visible; margin: 0; }
   .feuille {
+    transform: none !important;
     zoom: .75590551 !important;   /* 1050 px -> 210 mm */
     opacity: 1 !important;
     -webkit-print-color-adjust: exact;
