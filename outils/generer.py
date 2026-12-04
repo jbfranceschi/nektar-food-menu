@@ -9,6 +9,7 @@ Lit   donnees/vins.json  -> écrit vins/index.html   (si le fichier existe)
 
 Aucune dépendance : Python 3 standard suffit.
 """
+import hashlib
 import html
 import json
 import sys
@@ -89,6 +90,14 @@ def article_html(a):
       </li>"""
 
 
+def version(fichier):
+    """Empreinte courte du contenu d'un fichier, ajoutée à son adresse (?v=...).
+    Les téléphones gardent carte.css et ajuster.js en mémoire plusieurs heures :
+    dès que le fichier change, l'adresse change, et ils chargent la nouvelle version."""
+    contenu = (RACINE / fichier).read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(contenu).hexdigest()[:10]
+
+
 def page_html(donnees, prefixe=""):
     titre = donnees.get("titre", "Menu")
     sections = ""
@@ -120,7 +129,7 @@ def page_html(donnees, prefixe=""):
   <meta name="description" content="{e(donnees.get('description_page', titre + ' du bar à vin NEKTAR à Paris'))}">
   <link rel="preload" href="{prefixe}assets/polices/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{prefixe}assets/polices/CormorantGaramond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{prefixe}assets/carte.css">
+  <link rel="stylesheet" href="{prefixe}assets/carte.css?v={version('assets/carte.css')}">
   <script>document.documentElement.className += " js";</script>
 </head>
 <body>
@@ -134,7 +143,7 @@ def page_html(donnees, prefixe=""):
       </div>{legende}
     </main>
   </div>
-  <script src="{prefixe}assets/ajuster.js"></script>
+  <script src="{prefixe}assets/ajuster.js?v={version('assets/ajuster.js')}"></script>
 </body>
 </html>
 """
