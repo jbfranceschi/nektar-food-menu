@@ -14,7 +14,7 @@
     },
     {
       "nom": "Pressé de cochon, crème de butternut",
-      "description": "Cochon confit de longues heures au four, pressé puis doré à la poêle, servi sur une crème de butternut aux épices douces.",
+      "description": "Cochon confit de longues heures au four, tendre et fondant, servi sur une crème de butternut aux épices douces.",
       "prix": "17 €",
       "allergenes": [
         "lactose"
@@ -30,7 +30,7 @@
     },
     {
       "nom": "Le Grilled cheese au pastrami",
-      "description": "Pain de mie doré au beurre, pastrami fondant et fromages fondus qui filent à chaque bouchée.",
+      "description": "Pain de mie grillé, pastrami fondant et fromages fondus qui filent à chaque bouchée.",
       "prix": "16 €",
       "allergenes": [
         "gluten",
@@ -38,8 +38,8 @@
       ]
     },
     {
-      "nom": "Foie gras de canard maison",
-      "description": "Foie gras mi-cuit préparé par nos soins, servi avec son pain grillé et une pointe de fleur de sel.",
+      "nom": "Foie gras de canard mi-cuit",
+      "description": "Foie gras de canard mi-cuit, servi avec son pain grillé et une pointe de fleur de sel.",
       "prix": "18 €",
       "allergenes": [
         "gluten"
